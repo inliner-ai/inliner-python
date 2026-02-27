@@ -283,6 +283,10 @@ class InlinerClient:
         if description: payload["description"] = description
         return self._api_fetch("POST", "account/projects", json=payload)
 
+    def get_project_details(self, project_id: str) -> Dict[str, Any]:
+        """Get detailed configuration for a specific project."""
+        return self._api_fetch("GET", f"account/projects/{project_id}")
+
     # --- Helpers ---
 
     def build_image_url(self, project: str, description: str, width: int, height: int, format: str = "png") -> str:
