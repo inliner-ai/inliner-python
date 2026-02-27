@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "inliner-ai"
+version = "1.0.0"
+description = "Official Python client for Inliner.ai — image tagging, generation, and management"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Inliner", email = "support@inliner.ai" },
+]
+keywords = [
+    "inliner",
+    "ai-images",
+    "tagging",
+    "image-generation",
+    "sdk",
+    "client",
+]
+dependencies = [
+    "httpx>=0.25.0",
+]
+
+[project.urls]
+Homepage = "https://inliner.ai"
+Repository = "https://github.com/inliner-ai/inliner-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/inliner"]
